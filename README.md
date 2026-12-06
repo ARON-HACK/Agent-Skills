@@ -10,6 +10,7 @@ API keys required unless the skill says so.
 | Skill | What it does |
 |---|---|
 | [audio-briefing](skills/audio-briefing/SKILL.md) | Turns a task list, news digest, report or meeting notes into a short spoken briefing and an MP3, with every sentence checked against the source. Runs locally: macOS voices (including the downloadable Premium ones) or Kokoro, no API key. |
+| [agent-usage-efficiency](skills/agent-usage-efficiency/SKILL.md) | Profiles how efficiently you use Claude Code from your own local session logs and git history: where the tokens go, how much of that spend ended in work that landed, what never landed, and how much steering each landed change took, with coaching notes backed by published research. Read-only, standard library only; it prints totals and percentages, never prompt or response text. |
 
 ## Install
 
