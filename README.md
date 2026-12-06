@@ -16,7 +16,7 @@ API keys required unless the skill says so.
 Copy a skill's folder into your project's `.claude/skills/` (for one repo) or into
 `~/.claude/skills/` (for every project):
 
-    git clone https://github.com/Nisaetus-AI/Agent-Skills
+    git clone https://github.com/ARON-HACK/Agent-Skills
     mkdir -p your-project/.claude/skills
     cp -R Agent-Skills/skills/<name> your-project/.claude/skills/
 
